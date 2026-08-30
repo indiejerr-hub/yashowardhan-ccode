@@ -1,6 +1,7 @@
 //Q92: Find the first repeating lowercase alphabet in a string.
 
 #include <stdio.h>
+#include <string.h>
 int main()
 {
 char str[200];
